@@ -4,13 +4,15 @@ A minimalist, responsive portfolio showcasing my projects, technical skills and 
 
 **[Live Portfolio ↗](https://portfolio-94g44gqqd-akshaykumar1.vercel.app/)**
 
+**[Download Resume (PDF)](resume.pdf)**
+
 ## Built with
 
 HTML and CSS. The site is static and has no build step or runtime dependencies.
 
 ## Files
 
-`index.html` is the portfolio page; `style.css` contains its styles; `resume.html` is a printable resume.
+`index.html` is the portfolio page; `style.css` contains its styles; `resume.html` is a printable resume, and `resume.pdf` is the downloadable PDF.
 
 ## Run locally
 
