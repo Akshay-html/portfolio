@@ -2,6 +2,8 @@
 
 A minimalist, responsive portfolio showcasing my projects, technical skills and AI learning milestones.
 
+**[Live Portfolio ↗](https://portfolio-94g44gqqd-akshaykumar1.vercel.app/)**
+
 ## Built with
 
 HTML and CSS. The site is static and has no build step or runtime dependencies.
